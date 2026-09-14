@@ -51,7 +51,7 @@ export function Header({
     setTemperature("fahrenheit");
   }
   function speedKm() {
-    setWindSpeed("km\h");
+    setWindSpeed("km/h");
   }
   function speedMp() {
     setWindSpeed("mph");
@@ -98,11 +98,11 @@ export function Header({
           <div className="option unit-wind-speed">
             <h5>Wind Speed</h5>
             <button
-              className={windSpeed === "km\h" ? "check" : ""}
+              className={windSpeed === "km/h" ? "check" : ""}
               onClick={speedKm}
             >
               <h6>km/h</h6>
-              {windSpeed === "km\h" ? <img src={check} /> : <></>}
+              {windSpeed === "km/h" ? <img src={check} /> : <></>}
             </button>
 
             <button

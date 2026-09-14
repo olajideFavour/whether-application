@@ -89,7 +89,7 @@ export function Search({searchText, setSearchInput, setApiError, setNotFound, se
       <div className="search-section">
         <img className="search-icon" src={searchIcon} />
         <input
-          placeholder="Send a message to Chatbot"
+          placeholder="Search City or Country"
           size="30"
           onKeyDown={enterSearch}
           onChange={saveInputText}
