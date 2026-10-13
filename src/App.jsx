@@ -8,7 +8,7 @@ import { useState } from "react";
 function App() {
   const [searchText, setSearchInput] = useState([]);
   const [temperature, setTemperature] = useState("celsius");
-  const [windSpeed, setWindSpeed] = useState("km\h");
+  const [windSpeed, setWindSpeed] = useState("km/h");
   const [precipitaions, setPrecipitations] = useState("mm");
   const [notFound , setNotFound] = useState(false)
   const [apiError , setApiError] = useState(false)
