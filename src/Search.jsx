@@ -7,7 +7,7 @@ import { Button, SearchLoading} from "./Search-component/Button";
 export function Search({setSearchInput, setApiError, setNotFound, setIsLoading}) {
   const [inputText, setInputText] = useState("");
   const [searchResult, setSearchResult] = useState([]);
-  const [ setSearchLoading] = useState(false);
+  const [ Searchloading, setSearchLoading] = useState(false);
   const resultRef = useRef(null);
 
 
